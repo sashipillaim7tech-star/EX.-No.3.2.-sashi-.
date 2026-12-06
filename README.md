@@ -10,38 +10,58 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1.Open autodesk fusion 360 , select new, choose part design and click on the create icon.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+2.Then click on create sketch icon and choose front view to proceed further.
+<img width="1203" height="1360" alt="image" src="https://github.com/user-attachments/assets/a90cd079-ad37-4ad2-a011-26342396f1e6" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3.Draw a circle of diameter 220mm.
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+4.Next , draw a rectangle with the dimensions of 120mm X 60mm.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+5.Now , extend the bottom length of the rectangle to the circle, now this length looks like the diameter of the circle and looks like a semicircle.
 
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
+6.Using the trim option , cut the bottom circumference of the circle and the bottom length of the rectangle.
+<img width="1536" height="916" alt="image" src="https://github.com/user-attachments/assets/e0033da3-6d83-4685-b721-1f0ad423d22a" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+7.Click on the finish sketch icon , and extrude the structure to 150mm.
 
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
+8.Now select the offset plane option from the construct menu.
+<img width="1463" height="1236" alt="image" src="https://github.com/user-attachments/assets/2f591e84-5106-46a5-b1fb-68a36bf75689" />
 
-7.	Use extrude option to convert 3D model from sketch
+9.Choose the right plane and extend the white arrow towards the outer curved surface of the extruded structure.
 
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
+10.Now click on the right plane and select the create sketch icon.
+ 
+11.Now draw a rectangle with the dimensions of 120mm X 30mm at the center of the structure.
 
+12.Click on the finish sketch icon and  extrude the structure to 120mm.
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+13.Now fillet the two outside vertical widths of the newly extruded structure of  radius 60mm using the fillet option.
+<img width="1600" height="917" alt="image" src="https://github.com/user-attachments/assets/045f5c16-0e92-4156-b7a3-c98556b073d7" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+14.Now , click on the upper surface of the newly extruded structure and select create sketch.
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+15.Now draw a circle of diameter 40mm at 20 mm away from the filleted region.
+
+16.Click on the finish sketch icon and extrude the structure to create a hole using cut operation.
+
+17.Mirror the newly created extruded structure to the left side as same as present in the right side using mirror option from the create menu.
+<img width="1184" height="1600" alt="image" src="https://github.com/user-attachments/assets/27fd0171-d719-44d9-9053-9289a3ecbe12" />
+
+18.Now , select create sketch and choose the top view and draw a circle of diameter 20mm on the centre of the firstly extruded structure.
+
+19.Click on the finish sketch icon and extrude the structure to create a hole using the cut operation.
+<img width="1251" height="1600" alt="image" src="https://github.com/user-attachments/assets/d81f6280-5349-45f0-8a3d-df4b419c2324" />
+
+20.Now , after saving this newly created 3D model , create a drawing file by going to the design icon and select ‘From Design’ option and select the scale ratio as 1:0.9 .
+
+21.Mention  all the required linear , radial and diametrical dimensions of the created 3D model and save the file.
+
 
 ## OUTPUT:
+<img width="1917" height="951" alt="Screenshot 2026-11-13 194059" src="https://github.com/user-attachments/assets/a3ea8bf6-ef72-40f4-bf0f-ea58daf789f1" />
+<img width="1917" height="951" alt="Screenshot 2026-11-13 194220" src="https://github.com/user-attachments/assets/33115ea6-6b0d-44d7-a9a5-aaace246c924" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
